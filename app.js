@@ -40,6 +40,7 @@
       goodHint: 'Écart avec ta moyenne, d’après les étiquettes de tes journées.',
       goodEmpty: 'Ajoute des étiquettes à tes journées : après quelques jours, tu verras ce qui fait fleurir Ficus.',
       emptyData: 'Pas encore de données. Note ta première journée dans l’onglet Aujourd’hui !',
+      reminder: 'Rappel du soir', reminderBtn: 'Ajouter le rappel de 20h', reminderHint: 'Ajoute à ton calendrier un rendez-vous chaque soir à 20h : ton téléphone te le rappellera. Pour l\u2019arrêter, supprime-le du calendrier.', reminderFile: 'ficus-rappel.ics',
       lang: 'Langue', theme: 'Apparence', auto: 'Auto', light: 'Clair', dark: 'Sombre',
       data: 'Tes données', dataHint: 'Tout reste sur ce téléphone. Fais une sauvegarde de temps en temps.',
       exportBtn: 'Sauvegarder', importBtn: 'Restaurer', reset: 'Tout effacer', resetArmed: 'Touche encore pour tout effacer',
@@ -90,6 +91,7 @@
       goodHint: 'Difference from your average, based on your day tags.',
       goodEmpty: 'Add tags to your days: after a few days you’ll see what makes Ficus bloom.',
       emptyData: 'No data yet. Rate your first day in the Today tab!',
+      reminder: 'Evening reminder', reminderBtn: 'Add the 8 pm reminder', reminderHint: 'Adds a daily 8 pm event to your calendar, so your phone reminds you. To stop it, delete the event from your calendar.', reminderFile: 'ficus-reminder.ics',
       lang: 'Language', theme: 'Appearance', auto: 'Auto', light: 'Light', dark: 'Dark',
       data: 'Your data', dataHint: 'Everything stays on this phone. Make a backup now and then.',
       exportBtn: 'Back up', importBtn: 'Restore', reset: 'Erase everything', resetArmed: 'Tap again to erase everything',
@@ -427,6 +429,7 @@
     $('.sheet-panel').setAttribute('aria-label', t.settings);
     $('.sheet-panel').innerHTML =
       '<div class="sheet-head"><h2>' + esc(t.settings) + '</h2><button class="icon-btn" data-action="close-sheet" aria-label="' + esc(t.close) + '">' + I.close + '</button></div>' +
+      '<div class="field"><span>' + esc(t.reminder) + '</span><a class="btn primary" href="' + t.reminderFile + '">' + esc(t.reminderBtn) + '</a><small>' + esc(t.reminderHint) + '</small></div>' +
       '<div class="field"><span>' + esc(t.lang) + '</span><div class="choice">' + ch('lang', 'fr', 'Français') + ch('lang', 'en', 'English') + '</div></div>' +
       '<div class="field"><span>' + esc(t.theme) + '</span><div class="choice">' + ch('theme', 'auto', t.auto) + ch('theme', 'light', t.light) + ch('theme', 'dark', t.dark) + '</div></div>' +
       '<div class="field"><span>' + esc(t.data) + '</span><div class="row"><button class="btn" data-action="export">' + esc(t.exportBtn) + '</button>' +
